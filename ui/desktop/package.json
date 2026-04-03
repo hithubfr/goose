@@ -128,7 +128,7 @@
     "@vitest/coverage-v8": "^4.0.15",
     "@vitest/ui": "^4.0.15",
     "autoprefixer": "^10.4.22",
-    "electron": "^39.2.4",
+    "electron": "^39.8.6",
     "electron-devtools-installer": "^4.0.0",
     "eslint": "^9.39.1",
     "eslint-plugin-react": "^7.37.5",
